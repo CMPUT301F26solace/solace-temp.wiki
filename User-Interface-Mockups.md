@@ -51,4 +51,5 @@
 <img width="800" height="650" alt="the_storyboard" src="https://github.com/user-attachments/assets/25e29d02-d6f5-44e3-ac72-31965bbb6e8e" />
 
 ## Organizer Storyboard
-<img width="1281" height="1366" alt="Frame 1" src="https://github.com/user-attachments/assets/ff4987d3-893e-40f4-a62a-68cce0da8231" />
+<img width="1281" height="1366" alt="678719039-ff4987d3-893e-40f4-a62a-68cce0da8231" src="https://github.com/user-attachments/assets/a7a0190b-4b2b-4fe5-a6f3-f85b595ae693" />
+
