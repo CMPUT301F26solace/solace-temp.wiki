@@ -11,6 +11,6 @@
 ### Project Part 2 Deliverables:
 * [User Stories](https://github.com/orgs/CMPUT301F26solace/projects/2/views/2)
 * [CRC cards](CRC-CARDS)
-* [User Interface Mockup](User-Interface-Mockup)
+* [User Interface Mockup](User-Interface-Mockups)
  
 ### Project Part 3 Deliverables:
