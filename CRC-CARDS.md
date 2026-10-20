@@ -112,3 +112,12 @@
 | Generate a unique, scannable code that links directly to a specific campsite's details | Campsite |
 | Process scans to allow entrants to view campsite information and join active lotteries | Entrant |
 || Lottery |
+
+# Geolocation
+
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Store latitude and longitude coordinates provided by the campsite owner | Campsite |
+| Provide the entrant's current device location to view nearby campsites on a map | Entrant |
+| Calculate distance between locations to allow entrants to filter campsites within a selected radius | |
