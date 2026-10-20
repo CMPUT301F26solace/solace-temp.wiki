@@ -1,4 +1,4 @@
-# Welcome to the solace-temp (SOMEONE COME UP WITH A NAME) wiki!
+# Welcome to the solace-temp (SOMEONE COME UP WITH A PROJECT NAME) wiki!
 
 ### Team Members: 
 * Samuel Gillies - 
