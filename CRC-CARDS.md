@@ -49,6 +49,16 @@
 | Maintain the availability schedule set by the owner | Reservation |
 || Lottery |
 
+# Schedule
+
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Connects the camp owner to Entrant to allow for shared information| CampsiteOwner |
+| Connects the user to the campsite | Entrant |
+| To show and share the information of when the entrant is able to use the campsite | Reservation |
+| Maintain the information about the schedule between the owner and entrant |Notification  |
+
 # Lottery
 
 
