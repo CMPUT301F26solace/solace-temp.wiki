@@ -5,7 +5,7 @@
 * Kwasi Frimpong Owusu-Ansah - Kwasi-oa
 * Khaled Khereis - Jellymans-code
 * Alyssa Menezes - alyssamenezes
-* Oluwaseun Adegbite - Oluwaseon-30
+* Oluwaseun Adegbite - Oluwaseun-30
 * William King - kving1 
 
 ### Project Part 2 Deliverables:
