@@ -48,6 +48,6 @@
 
 ## Storyboard Sequences
 ### Entrant Storyboard
-<img width="800" height="700" alt="Storyboard" src="https://github.com/user-attachments/assets/ac1e6455-1712-481b-bf57-9033f3882593" />
+<img width="800" height="650" alt="the_storyboard" src="https://github.com/user-attachments/assets/25e29d02-d6f5-44e3-ac72-31965bbb6e8e" />
 
 ## Organizer Storyboard
