@@ -51,8 +51,7 @@
 <img width="800" height="650" alt="the_storyboard" src="https://github.com/user-attachments/assets/25e29d02-d6f5-44e3-ac72-31965bbb6e8e" />
 
 ## Organizer Storyboard
-<img width="1281" height="1366" alt="j" src="https://github.com/user-attachments/assets/eeb58a02-db58-4890-99a8-5b169ce5712f" />
-<img width="645" height="689" alt="Screenshot 2026-10-20 at 1 30 32 PM" src="https://github.com/user-attachments/assets/0424e8e8-938c-499f-89ed-07d4d5868133" />
+<img width="800" height="650" alt="j" src="https://github.com/user-attachments/assets/eeb58a02-db58-4890-99a8-5b169ce5712f" />
 
 
 
