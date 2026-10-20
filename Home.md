@@ -9,6 +9,7 @@
 * William King - kving1 
 
 ### Project Part 2:
-* a
-
+* [CRC cards](CRC-CARDS]
+* [User Interface Mockup](User-Interface-Mockup)
+ 
 ### Project Part 3:
