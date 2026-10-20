@@ -9,7 +9,8 @@
 * William King - kving1 
 
 ### Project Part 2:
-* [CRC cards](CRC-CARDS]
+* [User Stories](https://github.com/orgs/CMPUT301F26solace/projects/2/views/2)
+* [CRC cards](CRC-CARDS)
 * [User Interface Mockup](User-Interface-Mockup)
  
 ### Project Part 3:
