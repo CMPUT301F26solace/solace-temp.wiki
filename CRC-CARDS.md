@@ -37,8 +37,8 @@
 | Administer and moderate the application infrastructure | Profile |
 | Browse and remove registered campsites, profiles, and uploaded images | Campsite |
 | Remove campsite owners who violate the application policy | Notification |
-| Review logs for all notifications and messages exchanged between owners and entrants |  |
-|| Schedule |
+| Review logs for all notifications and messages exchanged between owners and entrants | Schedule |
+
 
 # Campsite
 
