@@ -3,7 +3,7 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Store information about a user | Entrant |
+| Stores information about a user | Entrant |
 | Hold personal updates such as name, email, and phone number | CampsiteOwner |
 | Identify the user via their device to bypass username and password requirements | Administrator |
 
