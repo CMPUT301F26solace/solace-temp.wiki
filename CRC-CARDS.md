@@ -27,6 +27,7 @@
 | Reject reservations and view currently booked dates | Reservation |
 | Send messages and notifications to entrants on the lottery waitlist | Notification |
 || Campsite |
+|| Schedule |
 
 # Administrator
 
@@ -37,6 +38,7 @@
 | Browse and remove registered campsites, profiles, and uploaded images | Campsite |
 | Remove campsite owners who violate the application policy | Notification |
 | Review logs for all notifications and messages exchanged between owners and entrants |  |
+|| Schedule |
 
 # Campsite
 
@@ -48,6 +50,7 @@
 | Generate and link to a scannable promotional QR code | QRCode |
 | Maintain the availability schedule set by the owner | Reservation |
 || Lottery |
+|| Schedule |
 
 # Schedule
 
@@ -56,7 +59,7 @@
 | :--- | :--- |
 | Connects the camp owner to Entrant to allow for shared information| CampsiteOwner |
 | Connects the user to the campsite | Entrant |
-| To show and share the information of when the entrant is able to use the campsite | Reservation |
+| To show and share extra optional information to the entrant | Reservation |
 | Maintain the information about the schedule between the owner and entrant |Notification  |
 
 # Lottery
@@ -68,6 +71,7 @@
 | Enforce an optional capacity limit for the waitlist | Entrant |
 | Automatically draw the specified number of winning entrants once the registration period ends | Notification |
 
+
 # Reservation
 
 
@@ -77,6 +81,7 @@
 | Maintain records of active, past, and cancelled reservations | CampsiteOwner |
 | Generate downloadable CSV confirmations for reservations and cancellations | Notification |
 || Campsite |
+|| Schedule |
 
 # Notification
 
@@ -86,8 +91,9 @@
 | Alert entrants when they win or lose a campsite lottery | Entrant |
 | Deliver confirmations for successful campsite reservations or cancellations | Reservation |
 | Store communication logs for administrative review | Administrator |
-|| Lottery |
+|Notifications based oh schedule| Lottery |
 || CampsiteOwner |
+|| Schedule |
 
 # Image
 
