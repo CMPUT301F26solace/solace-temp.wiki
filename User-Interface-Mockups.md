@@ -45,3 +45,9 @@
 #### 6. Facility Profile Management Screen `[US 02.01.03]`
 - **Purpose:** Manages facility organization information and contact details.
 - **Key Components:** Facility Name, Physical Address, Contact Phone, Contact Email, and "Save Facility Profile" action button.
+
+## Storyboard Sequences
+### Entrant Storyboard
+<img width="800" height="700" alt="Storyboard" src="https://github.com/user-attachments/assets/ac1e6455-1712-481b-bf57-9033f3882593" />
+
+## Organizer Storyboard
