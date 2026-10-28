@@ -53,4 +53,10 @@
 ## Campsite Owner Storyboard
 <img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/ff7d8bea-824a-49b6-b4b9-b17cfb868425" />
 
-#### 7. Waiting List & Map Screen `
+#### 7. Waiting List & Map Screen `[US 02.02.01]`
+- **Purpose:** Allows the campsite owner to view waiting-list entrants and their map join locations.
+- **Key Components:** Interactive map displaying join location pins, campsite header details, and a waitlist showing entrant names and join times.
+
+#### 8. Lottery Sampling Screen `[US 02.05.01]`
+- **Purpose:** Enables the owner to invite random entrants, cancel non-responsive applicants, and draw replacements when invitees decline.
+- **Key Components:** Sample size input field, "Run Lottery Draw" button, "Draw Replacement Applicant" button, and a list of invited entrants with "Cancel Entrant" action buttons.
