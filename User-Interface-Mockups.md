@@ -52,3 +52,5 @@
 
 ## Campsite Owner Storyboard
 <img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/ff7d8bea-824a-49b6-b4b9-b17cfb868425" />
+
+#### 7. Waiting List & Map Screen `
