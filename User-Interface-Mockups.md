@@ -51,4 +51,4 @@
 <img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/bd55cf08-d1e5-4278-b567-d3ee933880be" />
 
 ## Campsite Owner Storyboard
-<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/6ba47330-cf1f-490d-8180-f0b1f4c4bc1b" />
+<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/ff7d8bea-824a-49b6-b4b9-b17cfb868425" />
