@@ -1,6 +1,6 @@
 # User Interface Mockups & Screen Descriptions
 
-**Project Requirement Coverage:** `US 01.01.01` through `US 03.07.01`
+**Project Requirement Coverage**
 
 ---
 
@@ -12,21 +12,17 @@
 
 ### Entrant Screen Descriptions
 
-#### 1. Entrance & QR Code Scan Screen `[US 01.12.01]`
-- **Purpose:** Allows prospective campsite entrants to scan promotional QR codes using their device camera or search manually.
-- **Key Components:** Camera overlay box with viewfinder alignment markers, primary "Scan QR Code" button, manual input search bar, and fixed bottom navigation bar.
+#### 1. Entrance & QR Scan Screen
+- Prospective campers can scan promotional QR codes from posters using their device camera to immediately view campsite details, or search for campsites manually by typing keywords into the search bar.
 
-#### 2. Entrant Profile & Settings Screen `[US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.03.03, US 01.04.03, US 01.07.03, US 01.08.01]`
-- **Purpose:** Manages entrant profile details, preferences, and identification without requiring passwords.
-- **Key Components:** Deterministic default avatar generated from initials, custom profile image upload/remove actions, form fields for Name, Email, and Phone Number, notification opt-out toggle switch, and read-only Device ID indicator tag.
+#### 2. Entrant Profile & Settings Screen
+- Campers are identified automatically by their device without using a username or password. This screen allows campers to update their personal information (such as name, email, and phone number), manage notification preferences or opt out of push alerts entirely, view app policies and guidelines, or delete their profile from the app.
 
-#### 3. Campsite Details & Waiting List Screen `[US 01.01.01, US 01.01.02, US 01.01.05, US 01.01.06]`
-- **Purpose:** Displays complete campsite information and enables joining/leaving the campsite waiting list.
-- **Key Components:** High-resolution campsite poster header banner, campsite title (e.g., Banff National Park Campsite), price ($65 per night), registration period, geolocation requirement warning badge, primary "Join Waiting List" button, and "Leave Waiting List" button.
+#### 3. Campsite Search, Details & Waitlist Screen
+- Campers can search and filter campsites by location, date, and number of guests to display a filtered list of matching campsites. This screen displays summary information (including campsite name, location, maximum occupancy, and rating) as well as full campsite details. Campers can leave a rating for a campsite, join an active lottery waitlist directly from the details view, or leave the waitlist if they change their mind.
 
-#### 4. Entrant Notifications & Lottery Status Screen `[US 01.04.01, US 01.04.02, US 01.05.01, US 01.05.02, US 01.05.03]`
-- **Purpose:** Displays real-time updates and lottery draw results for joined campsites.
-- **Key Components:** Selected "Won Lottery" card (e.g., Banff National Park Campsite) with prominent "Accept Invitation" (green) and "Decline Invitation" (red) action buttons, and "Not Selected - Waiting List" status cards (e.g., Jasper National Park Campsite).
+#### 4. Notifications, Bookings & Lottery Results Screen
+- Displays notifications when a camper wins or loses a campsite lottery. Winners can view available booking dates, choose which campsite and dates to reserve in a multi-campsite lottery, confirm that they have read the campsite rules and policies, or decline the reservation. Campers can view lists of their active and past reservations, cancel an active reservation, and receive confirmation of reservations or cancellations via push notification or a downloadable CSV file.
 
 ---
 
@@ -38,13 +34,17 @@
 
 ### Campsite Owner Screen Descriptions
 
-#### 5. Campsite Owner Register Campsite Screen `[US 02.01.01, US 02.01.02, US 02.03.01, US 02.04.01, US 02.04.02]`
-- **Purpose:** Enables campsite owners to configure new campsites, upload promotional material, and set lottery parameters.
-- **Key Components:** Inputs for Title (e.g., Hinton-Grande Cache Campsite), Dates, Price ($65 per night), Registration Window, Maximum Occupancy, Description (Amenities), and Tags; toggle switch for maximum waiting list cap; toggle switch for mandatory geolocation verification; poster upload region; and "Generate QR Code & Publish" button.
+#### 5. Register & List Campsite Screen
+- Campsite owners can register a campsite with the app by providing campsite details, including name, location, description (amenities), maximum occupancy, map location, optional promotional images, and tags. Owners can create a lottery listing for a single campsite or multiple campsites over a specific registration period and booking period, set the number of lottery winners, set an optional maximum capacity for the waitlist, and automatically generate a unique promotional QR code that links directly to the listing upon publishing.
 
-#### 6. Campsite Profile Management Screen `[US 02.01.03]`
-- **Purpose:** Manages campsite information and contact details.
-- **Key Components:** Campsite Name (e.g., Hinton-Grande Cache area), Physical Address, Contact Phone, Contact Email, and "Save Campsite Profile" action button.
+#### 6. Campsite Profile & Management Screen
+- Allows campsite owners to view a list of all their registered campsites, view specific campsite details, update campsite information, modify active lottery listings, and check a calendar view of currently booked dates.
+
+#### 7. Waitlist & Map Screen
+- Displays an interactive map and itemized list of entrants who have joined the waitlist for a campsite lottery, allowing owners to view applicant details and geographic distribution. Owners can also view structured lists of active, past, and cancelled reservations for their campsites.
+
+#### 8. Lottery Control & Entrant Communication Screen
+- Allows owners to run automatic lottery draws after the registration period ends, draw replacement applicants, send notifications directly to entrants on the waitlist, view a log of all sent notifications, send direct messages to entrants who are reserving their campsite, and reject or cancel reservations when necessary.
 
 ## Storyboard Sequences
 ### Entrant Storyboard
@@ -52,11 +52,3 @@
 
 ## Campsite Owner Storyboard
 <img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/ff7d8bea-824a-49b6-b4b9-b17cfb868425" />
-
-#### 7. Waiting List & Map Screen `[US 02.02.01]`
-- **Purpose:** Allows the campsite owner to view waiting-list entrants and their map join locations.
-- **Key Components:** Interactive map displaying join location pins, campsite header details, and a waitlist showing entrant names and join times.
-
-#### 8. Lottery Sampling Screen `[US 02.05.01]`
-- **Purpose:** Enables the owner to invite random entrants, cancel non-responsive applicants, and draw replacements when invitees decline.
-- **Key Components:** Sample size input field, "Run Lottery Draw" button, "Draw Replacement Applicant" button, and a list of invited entrants with "Cancel Entrant" action buttons.
