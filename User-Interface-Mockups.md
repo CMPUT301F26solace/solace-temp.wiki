@@ -8,7 +8,7 @@
 
 | 1. QR Code Scan | 2. Profile & Settings | 3. Campsite Details | 4. Lottery Notifications |
 | :---: | :---: | :---: | :---: |
-| <img width="412" alt="image" src="https://github.com/user-attachments/assets/8f6bbe72-ebfe-4973-8f82-38720bee19f5" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/4b4e7744-67b3-4f2d-9cba-e95fa446d956" /> | <img width="412" alt="image" src="https://github.com/user-attachments/assets/6b775a24-bb72-4013-9bf9-b26d51d4480b" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/ff747871-08d5-4be4-8b38-a295306c29e0" /> |
+| <img width="412" alt="image" src="https://github.com/user-attachments/assets/8f6bbe72-ebfe-4973-8f82-38720bee19f5" /> | <img width="412" height="450" alt="image" src="https://github.com/user-attachments/assets/4b4e7744-67b3-4f2d-9cba-e95fa446d956" /> | <img width="412" alt="image" src="https://github.com/user-attachments/assets/6b775a24-bb72-4013-9bf9-b26d51d4480b" /> | <img width="412" height="450" alt="image" src="https://github.com/user-attachments/assets/ff747871-08d5-4be4-8b38-a295306c29e0" /> |
 
 ### Entrant Screen Descriptions
 
@@ -34,7 +34,7 @@
 
 | 5. Register Campsite | 6. Campsite Profile | 7. Waiting List & Map | 8. Lottery Sampling |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="650" alt="image" src="https://github.com/user-attachments/assets/4d7cc976-ff96-4fd3-82ae-80b7c759e18e" /> | <<img width="412" height="650" alt="image" src="https://github.com/user-attachments/assets/470bc815-0e9e-4eda-bb7e-79ac383864a2" /> | <img width="412" height="650" alt="image" src="https://github.com/user-attachments/assets/4708e4ad-a60d-42bb-abbf-6d81368b0248" /> | <img width="412" height="650" alt="image" src="https://github.com/user-attachments/assets/bcc6e926-7da3-462f-b3f4-84188d6565ad" /> |
+| <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/4d7cc976-ff96-4fd3-82ae-80b7c759e18e" /> | <<img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/470bc815-0e9e-4eda-bb7e-79ac383864a2" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/4708e4ad-a60d-42bb-abbf-6d81368b0248" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/bcc6e926-7da3-462f-b3f4-84188d6565ad" /> |
 
 ### Campsite Owner Screen Descriptions
 
