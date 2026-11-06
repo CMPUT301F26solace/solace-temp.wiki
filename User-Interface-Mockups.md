@@ -50,12 +50,6 @@
 | :---: | :---: | :---: |
 | <img width="412" height="550" alt="screen 9 pt 1" src="https://github.com/user-attachments/assets/cf406b02-4cc4-47f7-8d71-741f88a3a8ad" /> | <img width="412" height="550" alt="screen 9 pt 2" src="https://github.com/user-attachments/assets/81377f12-5c7c-45cc-9096-59907a7db5b3" /> | <img width="412" height="550" alt="screen 9 pt 3" src="https://github.com/user-attachments/assets/613c76a5-ec96-4b0e-9f27-2a6603cdd6ee" /> |
 
-### 3. Admin User Interface Flow
-
-| 9. Part 1 | 9. Part 2 | 9. Part 3 |
-| :---: | :---: | :---: |
-| <img width="412" height="1136" alt="Screen 9 · Part 1" src="https://github.com/user-attachments/assets/YOUR_ASSET_ID_1" /> | <img width="412" height="1136" alt="Screen 9 · Part 2" src="https://github.com/user-attachments/assets/YOUR_ASSET_ID_2" /> | <img width="412" height="1136" alt="Screen 9 · Part 3" src="https://github.com/user-attachments/assets/YOUR_ASSET_ID_3" /> |
-
 ### Admin Screen Descriptions
 
 #### 9. Admin Moderation & Logging Console
