@@ -14,7 +14,7 @@
 * [User Interface Mockup and Storyboard Sequences](User-Interface-Mockups)
  
 ### Project Part 3 Deliverables:
-* [UML Diagram]()
+* [UML Diagram](UML-Diagram)
 * [Updated Product Backlog](https://github.com/orgs/CMPUT301F26solace/projects/2/views/8)
 * [CRC cards](CRC-CARDS) have been updated 
 * [User Interface Mockup and Storyboard Sequences](User-Interface-Mockups) have been updated 
