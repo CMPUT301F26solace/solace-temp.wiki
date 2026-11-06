@@ -44,6 +44,12 @@
 #### 8. Lottery Control & Entrant Communication Screen
 - Allows owners to run automatic lottery draws after the registration period ends, draw replacement applicants, send notifications directly to entrants on the waitlist, view a log of all sent notifications, send direct messages to entrants who are reserving their campsite, and reject or cancel reservations when necessary.
 
+## 3. Admin User Interface Flow
+
+| 9. Part 1 | 9. Part 2 | 9. 9. Part 3 | 
+| :---: | :---: | :---: |
+|  | <img width="412" height="550" alt="screen 9 pt 1" src="https://github.com/user-attachments/assets/cf406b02-4cc4-47f7-8d71-741f88a3a8ad" /> | <img width="412" height="550" alt="screen 9 pt 3" src="https://github.com/user-attachments/assets/613c76a5-ec96-4b0e-9f27-2a6603cdd6ee" /> |
+
 ## Storyboard Sequences
 ### Entrant Storyboard
 <img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/bd55cf08-d1e5-4278-b567-d3ee933880be" />
