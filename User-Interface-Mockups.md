@@ -1,8 +1,5 @@
 # User Interface Mockups & Screen Descriptions
 
-**Project Requirement Coverage**
-
----
 
 ## 1. Entrant User Interface Flow
 
