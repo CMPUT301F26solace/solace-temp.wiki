@@ -28,7 +28,7 @@
 
 | 5. Register Campsite | 6. Campsite Profile | 7. Waiting List & Map | 8. Lottery Sampling |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/4d7cc976-ff96-4fd3-82ae-80b7c759e18e" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/470bc815-0e9e-4eda-bb7e-79ac383864a2" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/4708e4ad-a60d-42bb-abbf-6d81368b0248" /> | <img width="412" height="550" alt="image" src="https://github.com/user-attachments/assets/bcc6e926-7da3-462f-b3f4-84188d6565ad" /> |
+| <img width="412" height="550" alt="Screen 5 · Register campsite" src="https://github.com/user-attachments/assets/9d6f8700-62ab-4d5e-be99-8d1f1bf5efda" /> | <img width="412" height="550" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/5c638e03-6288-4c6e-adf0-cc21ec0eccc9" /> | <img width="412" height="550" alt="Screen 7 · Waiting list   map" src="https://github.com/user-attachments/assets/aa46fbf0-87e0-46b8-bfe7-60b48afee183" /> | <img width="412" height="550" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/b5e12b2e-abe5-41e7-a808-21c5a018b7ff" /> |
 
 ### Campsite Owner Screen Descriptions
 
