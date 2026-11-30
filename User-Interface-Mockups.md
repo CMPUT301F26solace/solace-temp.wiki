@@ -40,9 +40,15 @@
 
 ## 3. Admin User Interface Flow
 
-| 9. Part 1 | 9. Part 2 | 9. Part 3 | 
+| 8. | 9. | 10. | 
 | :---: | :---: | :---: |
-| <img width="412" height="550" alt="screen 9 pt 1" src="https://github.com/user-attachments/assets/cf406b02-4cc4-47f7-8d71-741f88a3a8ad" /> | <img width="412" height="550" alt="screen 9 pt 2" src="https://github.com/user-attachments/assets/81377f12-5c7c-45cc-9096-59907a7db5b3" /> | <img width="412" height="550" alt="screen 9 pt 3" src="https://github.com/user-attachments/assets/613c76a5-ec96-4b0e-9f27-2a6603cdd6ee" /> |
+| 
+<img width="412" height="892" alt="Admin_ Campsite Registry" src="https://github.com/user-attachments/assets/a86612dc-2aef-4d39-a585-9df8693d2ba5" />
+ | 
+<img width="412" height="892" alt="Admin_ User Directory" src="https://github.com/user-attachments/assets/f90cc62c-d47a-4e92-a927-6eca179586bb" />
+ | 
+<img width="412" height="892" alt="Platform Notification Logs" src="https://github.com/user-attachments/assets/8170101b-4f1e-440a-b071-2544faf5c8b3" />
+ |
 
 ### Admin Screen Descriptions
 
