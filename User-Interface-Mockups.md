@@ -6,10 +6,9 @@
 | 1. QR Code Scan | 2. Profile & Settings | 3. Campsite Details | 4. Lottery Notifications |
 | :---: | :---: | :---: | :---: |
 | 
-<img width="412" height="1136" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" />
- | 
-<img width="412" height="1136" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" />
- | <img width="412" height="550" alt="Screen 3 · Campsite details & waiting list" src="https://github.com/user-attachments/assets/835fc365-9b43-4b9d-b57e-9ca8b14a22fc" /> | <img width="412" height="550" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/f90ce6b9-1a51-4d43-ab3f-f5dd547747b4" /> |
+<img width="412" height="1136" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" />| <img width="412" height="1136" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" />| 
+<img width="412" height="1136" alt="Screen 3 · Campsite details   waiting list" src="https://github.com/user-attachments/assets/0bd6e8c0-480e-44fe-8061-4840c3acf554" /> | <img width="412" height="1136" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/3a54bdbb-8564-48c4-956d-c5df261e4ec7" />
+ |
 
 #### 1. Entrance & QR Scan Screen
 - Prospective campers can scan promotional QR codes from posters using their device camera to immediately view campsite details, or search for campsites manually by typing keywords into the search bar.
