@@ -61,11 +61,10 @@
 
 
 ## Storyboard Sequences
-### Entrant Storybo
-<img width="1920" height="2604" alt="Updated_Storyboard" src="https://github.com/user-attachments/assets/0f24bc43-91b5-4bf9-b8f7-19e2503cf42a" />
-ard
+### Entrant Storyboard
+<img width="640" height="868" alt="Entrant_Storyboard_Wiki" src="https://github.com/user-attachments/assets/4f2ebe84-60ca-439a-9e76-517db0e88c98" />
 
 
 ## Campsite Owner Storyboard
-<img width="1476" height="1130" alt="Updated_Owner_Storyboard" src="https://github.com/user-attachments/assets/df71cd63-3440-411e-bf94-86d3492711c3" />
+<img width="900" height="689" alt="Owner_Storyboard_Wiki" src="https://github.com/user-attachments/assets/f4101887-a875-4674-9da9-72fa74d6a432" />
 
