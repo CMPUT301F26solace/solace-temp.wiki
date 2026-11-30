@@ -5,7 +5,11 @@
 
 | 1. QR Code Scan | 2. Profile & Settings | 3. Campsite Details | 4. Lottery Notifications |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="550" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/ac365c36-4818-481e-9e37-ba081afca53b" /> | <img width="412" height="550" alt="Screen 2 · Profile & settings" src="https://github.com/user-attachments/assets/62b8ad50-5a8f-4e22-853c-64037a89fa70" /> | <img width="412" height="550" alt="Screen 3 · Campsite details & waiting list" src="https://github.com/user-attachments/assets/835fc365-9b43-4b9d-b57e-9ca8b14a22fc" /> | <img width="412" height="550" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/f90ce6b9-1a51-4d43-ab3f-f5dd547747b4" /> |
+| 
+<img width="412" height="1136" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" />
+ | 
+<img width="412" height="1136" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" />
+ | <img width="412" height="550" alt="Screen 3 · Campsite details & waiting list" src="https://github.com/user-attachments/assets/835fc365-9b43-4b9d-b57e-9ca8b14a22fc" /> | <img width="412" height="550" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/f90ce6b9-1a51-4d43-ab3f-f5dd547747b4" /> |
 
 #### 1. Entrance & QR Scan Screen
 - Prospective campers can scan promotional QR codes from posters using their device camera to immediately view campsite details, or search for campsites manually by typing keywords into the search bar.
@@ -25,7 +29,9 @@
 
 | 5. Register Campsite | 6. Campsite Profile | 7. Lottery Sampling |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="550" alt="Screen 5 · Register campsite" src="https://github.com/user-attachments/assets/9d6f8700-62ab-4d5e-be99-8d1f1bf5efda" /> | <img width="412" height="550" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/5c638e03-6288-4c6e-adf0-cc21ec0eccc9" /> | <img width="412" height="550" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/b5e12b2e-abe5-41e7-a808-21c5a018b7ff" /> |
+| <img width="412" height="550" alt="Screen 5 · Register campsite" src="https://github.com/user-attachments/assets/9d6f8700-62ab-4d5e-be99-8d1f1bf5efda" /> | <img width="412" height="550" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/5c638e03-6288-4c6e-adf0-cc21ec0eccc9" /> | 
+<img width="412" height="1136" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/33323274-ed0c-42d3-86b6-76a39b6839fd" />
+ |
 
 ### Campsite Owner Screen Descriptions
 
