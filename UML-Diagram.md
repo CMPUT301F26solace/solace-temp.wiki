@@ -8,7 +8,7 @@
 
 ## 3. Repository and Data Layer
 
-<img width="1250" height="650" alt="Part_4_UML_Diagram3" src="https://github.com/user-attachments/assets/cee3d126-bb0d-487e-b01c-088fb18cd5bc" />
+<img width="1250" height="550" alt="Part_4_UML_Diagram3" src="https://github.com/user-attachments/assets/cee3d126-bb0d-487e-b01c-088fb18cd5bc" />
 
 ## 4. UI and Navigation
 
