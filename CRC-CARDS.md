@@ -18,7 +18,7 @@
 | Associate the listing with its owning user (`ownerId`) | `Profile` |
 | Store a unique promotional QR code payload (`solace://campsite/{id}`) linking directly to the campsite | `Lottery` |
 | Track campsite creation metadata and active availability via reservations | `Reservation` |
-| | `CampsiteReview` |
+| Track status (ACTIVE, DRAFT, FLAGGED) and active availability.| `CampsiteReview` |
 | | `CampsiteDetailsScreen` |
 
 ### Geolocation
@@ -64,7 +64,7 @@
 | :--- | :--- |
 | Aggregate uploaded campsite images and profile avatars (`UploadedMediaAsset`) for admin moderation | `Campsite` |
 | Store entrant ratings and reviews (`CampsiteReview`) and support soft-deletion with average rating recalculation | `Profile` |
-| Record administrative moderation actions (`AdminImageRemovalLog`, `AdminRatingRemovalLog`, `AdminAuditAccessLog`) | `AdminMediaScreen` |
+| Record administrative moderation actions (`AdminImageRemovalLog`, `AdminRatingRemovalLog`, `AdminAuditAccessLog`) | `AdminMediaScreen`, `AdminOwnerRemovalLog`|
 | | `AdminReviewsScreen` |
 | | `AdminProfilesScreen` |
 
