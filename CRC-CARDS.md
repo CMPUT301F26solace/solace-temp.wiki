@@ -9,6 +9,7 @@
 | Identify users automatically via device ID without requiring username/password login | `DeviceIdentityManager` |
 | Track active view role (`ENTRANT`, `CAMPSITE_OWNER`, `ADMIN`) and `isAdmin` privileges | `AppRepository` |
 | Support permanent profile deletion and local session reset | `ProfileAndRoleScreen` |
+|  | `AdminLogsTabScreen` |
 
 ### Campsite
 | Responsibilities | Collaborators |
@@ -18,6 +19,7 @@
 | Store a unique promotional QR code payload (`solace://campsite/{id}`) linking directly to the campsite | `Lottery` |
 | Track campsite creation metadata and active availability via reservations | `Reservation` |
 | | `CampsiteReview` |
+| | `CampsiteDetailsScreen` |
 
 ### Geolocation
 | Responsibilities | Collaborators |
@@ -48,6 +50,7 @@
 | Track read state (`isSeen`) and clear consumed/viewed alerts | `Lottery` |
 | Record owner-sent waitlist broadcast history and recipient counts (`BroadcastNotification`) | `Reservation` |
 | Provide system-wide notification delivery logs for administrative review (`SystemNotificationLog`) | `WaitlistNotificationRules` |
+| | `AdminNotificationsLogsScreen` |
 
 ### OwnerEntrantMessage
 | Responsibilities | Collaborators |
@@ -63,6 +66,7 @@
 | Store entrant ratings and reviews (`CampsiteReview`) and support soft-deletion with average rating recalculation | `Profile` |
 | Record administrative moderation actions (`AdminImageRemovalLog`, `AdminRatingRemovalLog`, `AdminAuditAccessLog`) | `AdminMediaScreen` |
 | | `AdminReviewsScreen` |
+| | `AdminProfilesScreen` |
 
 ---
 
@@ -75,6 +79,8 @@
 | Define operations for waitlist management, lottery draws/redraws, booking confirmation, cancellations, profile deletion, and admin moderation | `Campsite` |
 | Decouple Compose screens from backend persistence so `FirestoreAppRepository` and `MockAppRepository` are interchangeable for production and unit testing | `Lottery` |
 | | `Reservation` |
+| | `CampsiteReview` |
+| | `UploadedMediaAsset` |
 
 ### FirestoreAppRepository
 | Responsibilities | Collaborators |
@@ -83,6 +89,8 @@
 | Manage media uploads and deletions in Firebase Storage (`uploadCampsiteImage`, profile avatar cleanup on deletion) | `DeviceIdentityManager` |
 | Enforce waitlist rules, slot-level double-booking prevention, automatic expired lottery draws, and guarded profile deletion (`isProfileDeleted`) | `WaitingListRules` |
 | | `WaitlistNotificationRules` |
+| | `FirebaseFirestore` |
+| | `FirebaseStorage` |
 
 ### DeviceIdentityManager
 | Responsibilities | Collaborators |
@@ -116,6 +124,9 @@
 | | `CampsiteListScreen` |
 | | `OwnerCampsitesScreen` |
 | | `AdminCampsitesScreen` |
+| | `Navhost` |
+| | `BottomNavItam` |
+| | `AdminReviewScreen` |
 
 ### ProfileAndRoleScreen (with PolicyAndGuidelinesScreen)
 | Responsibilities | Collaborators |
@@ -124,6 +135,8 @@
 | Display Admin View Navigation role switching (`ENTRANT`, `CAMPSITE_OWNER`, `ADMIN`) when `profile.isAdmin` is true | `Profile` |
 | Present the permanent deletion warning dialog and invoke `deleteEntrantProfile` | `ProfileValidator` |
 | Provide navigation to `EntrantReservationsScreen` and `PolicyAndGuidelinesScreen` | `MainActivity` |
+| | `AdminProfileRemovalLog` |
+| | `AdminOwnerRemovalLog` |
 
 ### CampsiteListScreen & CampsiteDetailsScreen (with CampsiteDialogs & QrScanScreen)
 | Responsibilities | Collaborators |
@@ -132,6 +145,11 @@
 | Display detailed campsite information, amenities, rules, promotional images, and active lotteries (`CampsiteDetailsScreen`) | `Campsite` |
 | Scan promotional campsite QR codes to open campsite details directly (`QrScanScreen`) | `Geolocation` |
 | Allow entrants to join or leave active lottery waiting lists via `LotteryWaitingListSection` and dialogs (`CampsiteDialogs`) | `Lottery` |
+| | `Profile` |
+| | `AdminNotificationsLogScreen` |
+| | `AdminRatingRemovalLog` |
+| | `AdminMediaScreen` |
+| | `AdminReviewsScreen` |
 
 ### CampsiteReservationScreen, EntrantReservationsScreen & EntrantNotificationsScreen
 | Responsibilities | Collaborators |
@@ -140,6 +158,8 @@
 | Display active, past, and cancelled reservations, handle entrant cancellation prompts, and trigger CSV export (`EntrantReservationsScreen`) | `Reservation` |
 | Display lottery win/loss alerts, owner broadcasts, and cancellation confirmations, and allow accepting/declining invitations (`EntrantNotificationsScreen`) | `AppNotification` |
 | | `CancellationCsvExporter` |
+| | `Lottery` |
+| | `BroadcastNotification` |
 
 ### OwnerCampsitesScreen, CreateCampsiteScreen, OwnerReservationsScreen & OwnerCalendarScreen
 | Responsibilities | Collaborators |
