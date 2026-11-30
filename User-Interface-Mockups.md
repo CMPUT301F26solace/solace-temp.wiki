@@ -23,9 +23,9 @@
 
 ## 2. Campsite Owner User Interface Flow
 
-| 5. Register Campsite | 6. Campsite Profile | 7. Waiting List & Map | 8. Lottery Sampling |
+| 5. Register Campsite | 6. Campsite Profile | 7. Lottery Sampling |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="550" alt="Screen 5 · Register campsite" src="https://github.com/user-attachments/assets/9d6f8700-62ab-4d5e-be99-8d1f1bf5efda" /> | <img width="412" height="550" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/5c638e03-6288-4c6e-adf0-cc21ec0eccc9" /> | <img width="412" height="550" alt="Screen 7 · Waiting list   map" src="https://github.com/user-attachments/assets/aa46fbf0-87e0-46b8-bfe7-60b48afee183" /> | <img width="412" height="550" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/b5e12b2e-abe5-41e7-a808-21c5a018b7ff" /> |
+| <img width="412" height="550" alt="Screen 5 · Register campsite" src="https://github.com/user-attachments/assets/9d6f8700-62ab-4d5e-be99-8d1f1bf5efda" /> | <img width="412" height="550" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/5c638e03-6288-4c6e-adf0-cc21ec0eccc9" /> | <img width="412" height="550" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/b5e12b2e-abe5-41e7-a808-21c5a018b7ff" /> |
 
 ### Campsite Owner Screen Descriptions
 
@@ -35,10 +35,7 @@
 #### 6. Campsite Profile & Management Screen
 - Allows campsite owners to view a list of all their registered campsites, view specific campsite details, update campsite information, modify active lottery listings, and check a calendar view of currently booked dates.
 
-#### 7. Waitlist & Map Screen
-- Displays an interactive map and itemized list of entrants who have joined the waitlist for a campsite lottery, allowing owners to view applicant details and geographic distribution. Owners can also view structured lists of active, past, and cancelled reservations for their campsites.
-
-#### 8. Lottery Control & Entrant Communication Screen
+#### 7. Lottery Control & Entrant Communication Screen
 - Allows owners to run automatic lottery draws after the registration period ends, draw replacement applicants, send notifications directly to entrants on the waitlist, view a log of all sent notifications, send direct messages to entrants who are reserving their campsite, and reject or cancel reservations when necessary.
 
 ## 3. Admin User Interface Flow
