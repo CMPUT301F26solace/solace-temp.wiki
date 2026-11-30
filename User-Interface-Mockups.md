@@ -5,7 +5,7 @@
 
 | 1. QR Code Scan | 2. Profile & Settings | 3. Campsite Details | 4. Lottery Notifications |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="1136" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" /> | <img width="412" height="1136" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" /> | <img width="412" height="1136" alt="Screen 3 · Campsite details   waiting list" src="https://github.com/user-attachments/assets/0bd6e8c0-480e-44fe-8061-4840c3acf554" /> | <img width="412" height="1136" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/3a54bdbb-8564-48c4-956d-c5df261e4ec7" /> |
+| <img width="412" height="892" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" /> | <img width="412" height="892" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" /> | <img width="412" height="892" alt="Screen 3 · Campsite details   waiting list" src="https://github.com/user-attachments/assets/0bd6e8c0-480e-44fe-8061-4840c3acf554" /> | <img width="412" height="892" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/3a54bdbb-8564-48c4-956d-c5df261e4ec7" /> |
 
 ### Entrant Screen Descriptions
 
