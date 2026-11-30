@@ -5,7 +5,7 @@
 
 | 1. QR Code Scan | 2. Profile & Settings | 3. Campsite Details | 4. Lottery Notifications |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="892" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" /> | <img width="412" height="892" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" /> | <img width="412" height="892" alt="Screen 3 · Campsite details   waiting list" src="https://github.com/user-attachments/assets/0bd6e8c0-480e-44fe-8061-4840c3acf554" /> | <img width="412" height="892" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/3a54bdbb-8564-48c4-956d-c5df261e4ec7" /> |
+| <img width="230" alt="Screen 1 · QR code scan" src="https://github.com/user-attachments/assets/7d9bd55e-0e80-4638-b331-1e2393dc9dd4" /> | <img width="230" alt="Screen 2 · Profile   settings" src="https://github.com/user-attachments/assets/4ed55bd6-6477-4c6b-8b86-c2614d765bc9" /> | <img width="230" alt="Screen 3 · Campsite details   waiting list" src="https://github.com/user-attachments/assets/0bd6e8c0-480e-44fe-8061-4840c3acf554" /> | <img width="230" alt="Screen 4 · Lottery notifications" src="https://github.com/user-attachments/assets/3a54bdbb-8564-48c4-956d-c5df261e4ec7" /> |
 
 ### Entrant Screen Descriptions
 
@@ -27,7 +27,7 @@
 
 | 5. Register Campsite | 6. Campsite Profile | 7. Lottery Sampling |
 | :---: | :---: | :---: |
-| <img width="208" height="568" alt="Screenshot 2026-11-30 at 2 03 26 AM" src="https://github.com/user-attachments/assets/8272aad8-ddf3-485d-adc8-6eef7c4eb59b" /> | <img width="412" height="1136" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/2a2c9d98-ce62-45a6-b410-1e91f44819d7" /> | <img width="412" height="1136" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/33323274-ed0c-42d3-86b6-76a39b6839fd" /> |
+| <img width="260" alt="Screenshot 2026-11-30 at 2 03 26 AM" src="https://github.com/user-attachments/assets/8272aad8-ddf3-485d-adc8-6eef7c4eb59b" /> | <img width="260" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/2a2c9d98-ce62-45a6-b410-1e91f44819d7" /> | <img width="260" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/33323274-ed0c-42d3-86b6-76a39b6839fd" /> |
 
 ### Campsite Owner Screen Descriptions
 
@@ -46,7 +46,7 @@
 
 | 8. Admin: Campsite Registry | 9. Admin: User Directory | 10. Platform Notification Logs |
 | :---: | :---: | :---: |
-| <img width="412" height="892" alt="Admin_ Campsite Registry" src="https://github.com/user-attachments/assets/a86612dc-2aef-4d39-a585-9df8693d2ba5" /> | <img width="412" height="892" alt="Admin_ User Directory" src="https://github.com/user-attachments/assets/f90cc62c-d47a-4e92-a927-6eca179586bb" /> | <img width="412" height="892" alt="Platform Notification Logs" src="https://github.com/user-attachments/assets/8170101b-4f1e-440a-b071-2544faf5c8b3" /> |
+| <img width="260" alt="Admin_ Campsite Registry" src="https://github.com/user-attachments/assets/a86612dc-2aef-4d39-a585-9df8693d2ba5" /> | <img width="260" alt="Admin_ User Directory" src="https://github.com/user-attachments/assets/f90cc62c-d47a-4e92-a927-6eca179586bb" /> | <img width="260" alt="Platform Notification Logs" src="https://github.com/user-attachments/assets/8170101b-4f1e-440a-b071-2544faf5c8b3" /> |
 
 ### Admin Screen Descriptions
 
