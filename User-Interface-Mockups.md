@@ -28,7 +28,7 @@
 
 | 5. Register Campsite | 6. Campsite Profile | 7. Lottery Sampling |
 | :---: | :---: | :---: | :---: |
-| <img width="412" height="550" alt="Screen 5 · Register campsite" src="https://github.com/user-attachments/assets/9d6f8700-62ab-4d5e-be99-8d1f1bf5efda" /> | <img width="412" height="550" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/5c638e03-6288-4c6e-adf0-cc21ec0eccc9" /> | 
+| <img width="208" height="568" alt="Screenshot 2026-11-30 at 2 03 26 AM" src="https://github.com/user-attachments/assets/8272aad8-ddf3-485d-adc8-6eef7c4eb59b" /> | <img width="412" height="1136" alt="Screen 6 · Campsite profile" src="https://github.com/user-attachments/assets/2a2c9d98-ce62-45a6-b410-1e91f44819d7" />| 
 <img width="412" height="1136" alt="Screen 8 · Lottery control" src="https://github.com/user-attachments/assets/33323274-ed0c-42d3-86b6-76a39b6839fd" />
  |
 
